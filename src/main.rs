@@ -5,7 +5,8 @@ use rand::RngExt;
 fn main() {
     println!("Угадайте число");
 
-    let secret_number = rand::rng().random_range(0..=10);
+    // uint
+    let secret_number = rand::rng().random_range(..=10);
 
     let mut guess = String::new();
     io::stdin().read_line(&mut guess).expect("Не удалось прочитать строку");
