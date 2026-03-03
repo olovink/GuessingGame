@@ -10,7 +10,7 @@ fn main() {
     let mut guess = String::new();
     io::stdin().read_line(&mut guess).expect("Не удалось прочитать строку");
 
-    let guess: u32 = guess.trim().parse().expect("Наберите число");
+    let guess: u32 = guess.trim().parse().expect("Введите число");
 
     println!("Секретное число: {secret_number}", secret_number = secret_number);
     println!("Вы загадали {guess}", guess = guess);
